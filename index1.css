@@ -1,0 +1,20 @@
+body {
+    background-color: #f0f8ff;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    color: rgb(0, 128, 49);
+    text-align: center;
+}
+
+p {
+    color: #444444;
+    font-size: 18px;
+    text-align: center;
+}
+
+hr {
+    border: 1px solid steelblue;
+}

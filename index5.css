@@ -1,0 +1,28 @@
+/* Body Styling */
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main Heading */
+h1 {
+    color: #17365d;
+}
+
+/* Link Styling */
+.links a {
+    display: inline-block;
+    background-color: #1769aa;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 8px;
+    border-radius: 6px;
+}
+
+/* Mouse Hover Effect */
+.links a:hover {
+    background-color: #0d3d66;
+}

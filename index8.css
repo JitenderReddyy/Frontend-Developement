@@ -1,0 +1,36 @@
+/* Body Styling */
+body {
+    background-color: #fff5ed;
+    font-family: Arial, sans-serif;
+}
+
+/* Menu Container Styling */
+.menu {
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 22px;
+    background-color: white;
+    border: 2px solid #d97706;
+    border-radius: 12px;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #9a3412;
+}
+
+/* Subheadings */
+h2 {
+    color: #b45309;
+    border-bottom: 1px solid #e5b98b;
+    padding-bottom: 5px;
+}
+
+/* Food Item Styling */
+.item {
+    display: flex;
+    justify-content: space-between;
+    padding: 7px 0;
+    color: #333333;
+}

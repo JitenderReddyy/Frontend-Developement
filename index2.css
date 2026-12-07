@@ -1,0 +1,33 @@
+/* Body Styling */
+body {
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+}
+
+/* Profile Card Styling */
+.profile {
+    background-color: white;
+    width: 420px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #cccccc;
+}
+
+/* Main Heading */
+h1 {
+    color: #174a7e;
+    text-align: center;
+}
+
+/* Subheading */
+h2 {
+    color: #287a65;
+}
+
+/* Paragraph Styling */
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}

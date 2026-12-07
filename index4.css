@@ -1,0 +1,37 @@
+/* Body Styling */
+body {
+    background-color: #eef8ff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Destination Container */
+.destination {
+    background-color: white;
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Main Heading */
+h1 {
+    color: #075985;
+}
+
+/* Image Styling */
+img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid #075985;
+}
+
+/* Paragraph Styling */
+p {
+    font-size: 17px;
+    color: #444444;
+}
+

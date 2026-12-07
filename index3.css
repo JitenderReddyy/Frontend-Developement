@@ -1,0 +1,29 @@
+/* Body Styling */
+body {
+    background-color: #fff8e7;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+    color: #a34a00;
+    text-align: center;
+}
+
+/* Favourite Things Container */
+.favourites {
+    background-color: white;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px 35px;
+    border-left: 6px solid orange;
+    border-radius: 8px;
+}
+
+/* List Item Styling */
+li {
+    font-size: 18px;
+    color: #333333;
+    padding: 6px;
+}

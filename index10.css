@@ -1,0 +1,42 @@
+/* Body Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333333;
+}
+
+/* Header Styling */
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 28px;
+}
+
+/* Section Styling */
+section {
+    background-color: white;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Subheading Styling */
+h2 {
+    color: #1769aa;
+}
+
+/* Link Styling */
+a {
+    color: #1769aa;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    background-color: #17365d;
+    color: white;
+    padding: 12px;
+}
